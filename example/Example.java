@@ -5,7 +5,7 @@
 //
 // Output: tmp/sdk-examples/ in lpdf's root, which the first argument names.
 
-import io.lpdf.*;
+import dev.lpdf.*;
 import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Path;

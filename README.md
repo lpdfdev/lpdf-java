@@ -1,16 +1,16 @@
-![Lpdf - PDF as Code](https://raw.githubusercontent.com/lpdfio/lpdf-java/main/lpdf-mark.svg)
+![Lpdf - PDF as Code](https://raw.githubusercontent.com/lpdfdev/lpdf-java/main/lpdf-mark.svg)
 
-[Lpdf](https://lpdf.io?utm_campaign=sdk-java&utm_medium=referral&utm_source=readme) Java SDK: render PDF documents from XML or from code.
+[Lpdf](https://lpdf.dev?utm_campaign=sdk-java&utm_medium=referral&utm_source=readme) Java SDK: render PDF documents from XML or from code.
 
 With data binding, PDF/A, PDF/UA, PDF/X and Factur-X / ZUGFeRD.
 
 ## Installation
 
-Maven, with the newest version on [Maven Central](https://central.sonatype.com/artifact/io.lpdf/lpdf):
+Maven, with the newest version on [Maven Central](https://central.sonatype.com/artifact/dev.lpdf/lpdf):
 
 ```xml
 <dependency>
-  <groupId>io.lpdf</groupId>
+  <groupId>dev.lpdf</groupId>
   <artifactId>lpdf</artifactId>
   <version>VERSION</version>
 </dependency>
@@ -19,15 +19,15 @@ Maven, with the newest version on [Maven Central](https://central.sonatype.com/a
 Gradle:
 
 ```kotlin
-implementation("io.lpdf:lpdf:VERSION")
+implementation("dev.lpdf:lpdf:VERSION")
 ```
 
 ## Usage
 
 ```java
-import io.lpdf.*;
+import dev.lpdf.*;
 import java.util.List;
-import static io.lpdf.L.NoAttr;
+import static dev.lpdf.L.NoAttr;
 
 var engine = L.engine();
 
@@ -60,12 +60,12 @@ byte[] pdf = engine.render(doc);
 
 ## Docs
 
-[lpdf.io/docs](https://lpdf.io/docs/install/?sdk=java&utm_campaign=sdk-java&utm_medium=referral&utm_source=readme)
+[lpdf.dev/docs](https://lpdf.dev/docs/install/?sdk=java&utm_campaign=sdk-java&utm_medium=referral&utm_source=readme)
 
 ## Issues
 
-Report bugs and request features at [github.com/lpdfio/lpdf/issues](https://github.com/lpdfio/lpdf/issues), the one tracker for the engine, the SDKs and the VS Code extension. Pull requests are not accepted.
+Report bugs and request features at [github.com/lpdfdev/lpdf/issues](https://github.com/lpdfdev/lpdf/issues), the one tracker for the engine, the SDKs and the VS Code extension. Pull requests are not accepted.
 
 ---
 
-Licensed under the Lpdf License. See [LICENSE](https://github.com/lpdfio/lpdf-java/blob/main/LICENSE) for full terms.
+Licensed under the Lpdf License. See [LICENSE](https://github.com/lpdfdev/lpdf-java/blob/main/LICENSE) for full terms.
