@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- The old coordinates, io.lpdf:lpdf, at 0.41.1: a POM with no code, which relocates to dev.lpdf:lpdf.
+     Maven prints that the artifact moved and resolves the new one. Published once, by .github/workflows/stub.yml. -->
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+
+  <groupId>io.lpdf</groupId>
+  <artifactId>lpdf</artifactId>
+  <version>0.41.1</version>
+  <packaging>pom</packaging>
+
+  <name>Lpdf (moved to dev.lpdf:lpdf)</name>
+  <description>Lpdf moved to dev.lpdf:lpdf. This POM has no code: it relocates to the new coordinates.</description>
+  <url>https://lpdf.dev</url>
+
+  <licenses>
+    <license>
+      <name>Lpdf License</name>
+      <url>https://github.com/lpdfdev/lpdf-java/blob/main/LICENSE</url>
+      <distribution>repo</distribution>
+    </license>
+  </licenses>
+
+  <developers>
+    <developer>
+      <name>Codesense LLC</name>
+      <email>license@lpdf.dev</email>
+      <organization>Codesense LLC</organization>
+      <organizationUrl>https://lpdf.dev</organizationUrl>
+    </developer>
+  </developers>
+
+  <scm>
+    <connection>scm:git:https://github.com/lpdfdev/lpdf-java.git</connection>
+    <developerConnection>scm:git:https://github.com/lpdfdev/lpdf-java.git</developerConnection>
+    <url>https://github.com/lpdfdev/lpdf-java</url>
+  </scm>
+
+  <distributionManagement>
+    <relocation>
+      <groupId>dev.lpdf</groupId>
+      <artifactId>lpdf</artifactId>
+      <version>0.42.0</version>
+      <message>Lpdf moved to dev.lpdf:lpdf. Change the groupId of the dependency to dev.lpdf, and its imports from io.lpdf to dev.lpdf.</message>
+    </relocation>
+  </distributionManagement>
+
+  <build>
+    <plugins>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-gpg-plugin</artifactId>
+        <version>3.2.8</version>
+        <configuration>
+          <!-- The key and its passphrase come from the environment, MAVEN_GPG_KEY and MAVEN_GPG_PASSPHRASE. -->
+          <signer>bc</signer>
+        </configuration>
+        <executions>
+          <execution>
+            <id>sign-artifacts</id>
+            <phase>verify</phase>
+            <goals>
+              <goal>sign</goal>
+            </goals>
+          </execution>
+        </executions>
+      </plugin>
+      <plugin>
+        <groupId>org.sonatype.central</groupId>
+        <artifactId>central-publishing-maven-plugin</artifactId>
+        <version>0.12.0</version>
+        <extensions>true</extensions>
+        <configuration>
+          <publishingServerId>central</publishingServerId>
+          <autoPublish>true</autoPublish>
+          <waitUntil>published</waitUntil>
+          <waitMaxTime>3600</waitMaxTime>
+        </configuration>
+      </plugin>
+    </plugins>
+  </build>
+</project>
