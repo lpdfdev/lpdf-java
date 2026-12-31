@@ -1,15 +1,15 @@
 package com.example;
 
-import static io.lpdf.L.NoAttr;
+import static dev.lpdf.L.NoAttr;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
-import io.lpdf.*;
+import dev.lpdf.*;
 import java.nio.charset.StandardCharsets;
 import java.util.List;
 import org.junit.jupiter.api.Test;
 
 /**
- * The invoice of the SDK's design, as an app outside the package writes it: <code>import io.lpdf.*</code>, <code>L.</code>
+ * The invoice of the SDK's design, as an app outside the package writes it: <code>import dev.lpdf.*</code>, <code>L.</code>
  * on every builder, fluent attributes or <code>NoAttr</code>, and children as <code>List.of</code>.
  */
 class SketchTest {

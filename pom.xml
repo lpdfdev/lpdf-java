@@ -4,7 +4,7 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
   <modelVersion>4.0.0</modelVersion>
 
-  <groupId>io.lpdf</groupId>
+  <groupId>dev.lpdf</groupId>
   <artifactId>lpdf</artifactId>
   <!-- The release sets the version of the tag; a build of main is never published. -->
   <version>0.0.0-SNAPSHOT</version>
@@ -12,12 +12,12 @@
 
   <name>Lpdf</name>
   <description>Lpdf Java SDK: render PDF documents from XML or from code. With data binding, PDF/A, PDF/UA, PDF/X and Factur-X / ZUGFeRD.</description>
-  <url>https://lpdf.io</url>
+  <url>https://lpdf.dev</url>
 
   <licenses>
     <license>
       <name>Lpdf License</name>
-      <url>https://github.com/lpdfio/lpdf-java/blob/main/LICENSE</url>
+      <url>https://github.com/lpdfdev/lpdf-java/blob/main/LICENSE</url>
       <distribution>repo</distribution>
     </license>
   </licenses>
@@ -25,16 +25,16 @@
   <developers>
     <developer>
       <name>Codesense LLC</name>
-      <email>license@lpdf.io</email>
+      <email>license@lpdf.dev</email>
       <organization>Codesense LLC</organization>
-      <organizationUrl>https://lpdf.io</organizationUrl>
+      <organizationUrl>https://lpdf.dev</organizationUrl>
     </developer>
   </developers>
 
   <scm>
-    <connection>scm:git:https://github.com/lpdfio/lpdf-java.git</connection>
-    <developerConnection>scm:git:https://github.com/lpdfio/lpdf-java.git</developerConnection>
-    <url>https://github.com/lpdfio/lpdf-java</url>
+    <connection>scm:git:https://github.com/lpdfdev/lpdf-java.git</connection>
+    <developerConnection>scm:git:https://github.com/lpdfdev/lpdf-java.git</developerConnection>
+    <url>https://github.com/lpdfdev/lpdf-java</url>
   </scm>
 
   <properties>
@@ -164,7 +164,7 @@
               <goal>compile</goal>
             </goals>
             <configuration>
-              <name>io.lpdf.internal.LpdfModule</name>
+              <name>dev.lpdf.internal.LpdfModule</name>
               <wasmFile>${project.basedir}/wasm/lpdf.wasm</wasmFile>
             </configuration>
           </execution>
@@ -187,7 +187,7 @@
         <configuration>
           <archive>
             <manifestEntries>
-              <Automatic-Module-Name>io.lpdf</Automatic-Module-Name>
+              <Automatic-Module-Name>dev.lpdf</Automatic-Module-Name>
             </manifestEntries>
           </archive>
         </configuration>
@@ -226,7 +226,7 @@
             <artifactId>maven-javadoc-plugin</artifactId>
             <version>3.12.0</version>
             <configuration>
-              <excludePackageNames>io.lpdf.internal</excludePackageNames>
+              <excludePackageNames>dev.lpdf.internal</excludePackageNames>
               <doclint>all,-missing</doclint>
             </configuration>
             <executions>
